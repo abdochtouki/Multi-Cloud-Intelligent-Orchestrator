@@ -1,0 +1,3 @@
+DISKO 3
+fls -r disko-3.dd display content 
+binwalk -Me disko-3.dd extaract
